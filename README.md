@@ -10,12 +10,12 @@ Full-Stack Developer | Software Engineering Student
 
 I'm a **Software Engineering student** and aspiring **Full-Stack Developer** who enjoys turning ideas into real-world applications.
 
-* 🚀 Building modern and scalable web applications
-* 💻 Passionate about clean code and great user experiences
-* 🎨 Interested in UI/UX and modern interface design
-* 🧠 Always learning new technologies
-* 🔧 Enjoy solving problems and building useful software
-* 🎯 Working toward becoming a strong professional Full-Stack Developer
+- 🚀 Building modern and scalable web applications
+- 💻 Passionate about clean code and great user experiences
+- 🎨 Interested in UI/UX and modern interface design
+- 🧠 Always learning new technologies
+- 🔧 Enjoy solving problems and building useful software
+- 🎯 Working toward becoming a strong professional Full-Stack Developer
 
 ---
 
@@ -47,6 +47,18 @@ I'm a **Software Engineering student** and aspiring **Full-Stack Developer** who
 
 ---
 
+<h2 align="center">⚡ Stats ⚡</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=richmanbeka&background=0d1117&border=e4e2e2&stroke=e4e2e2&ring=38bdf8&fire=38bdf8&currStreakNum=38bdf8&sideNums=38bdf8&currStreakLabel=38bdf8&sideLabels=38bdf8&dates=c9d1d9" alt="GitHub Streak" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=richmanbeka&show_icons=true&rank_icon=github&commits_year=2026&hide_border=false&bg_color=0d1117&border_color=e4e2e2&title_color=38bdf8&icon_color=38bdf8&ring_color=38bdf8&text_color=c9d1d9" alt="GitHub Stats" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=richmanbeka&layout=compact&langs_count=8&hide_border=false&bg_color=0d1117&border_color=e4e2e2&title_color=38bdf8&text_color=c9d1d9" alt="Most Used Languages" />
+</p>
+
+---
 
 ## 🐍 Contribution Activity
 
@@ -64,13 +76,13 @@ I'm a **Software Engineering student** and aspiring **Full-Stack Developer** who
 
 I'm currently improving my skills in:
 
-* ⚡ Advanced Next.js
-* 🟦 TypeScript
-* 🟢 Node.js & Express
-* 🐘 PostgreSQL
-* 🐳 Docker
-* 🏗️ Software architecture
-* 🎨 UI/UX design
+- ⚡ Advanced Next.js
+- 🟦 TypeScript
+- 🟢 Node.js & Express
+- 🐘 PostgreSQL
+- 🐳 Docker
+- 🏗️ Software architecture
+- 🎨 UI/UX design
 
 ---
 
